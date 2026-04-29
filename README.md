@@ -1,111 +1,87 @@
-# Vansh Panwar - Data Analyst Portfolio
+# Jatin Kumar Singh — Data Analyst Portfolio
 
-Welcome to my personal portfolio website! I'm Vansh Panwar, a passionate Data Analyst with expertise in Python, SQL, and data visualization tools. This portfolio showcases my projects, skills, and experience in the field of data analytics.
+Welcome to my personal portfolio. This site showcases my projects, skills, and contact details.
 
 ## 🚀 About Me
 
-I'm a Data Analyst with strong skills in Python, SQL, Pandas, and NumPy. I have hands-on experience in data cleaning, analysis, and visualization, working with real-world datasets to derive actionable insights and build impactful, data-driven solutions.
+Data Analyst with strong skills in Python, SQL, Pandas, and NumPy. Experienced in data cleaning, analysis, and visualization, and building interactive dashboards and EDA workflows to extract actionable insights from real-world datasets.
 
 **Location:** New Delhi, India  
-**Email:** vanshpanwar0018@gmail.com  
-**Phone:** +91 88001 25054  
-**LinkedIn:** [linkedin.com/in/vanshpanwar018](https://www.linkedin.com/in/vanshpanwar018/)  
-**GitHub:** [github.com/VanshP018](https://github.com/VanshP018)
+**Email:** jatinkumarsingh694@gmail.com  
+**Phone:** +91 87369 69458  
+**GitHub:** https://github.com/jatinkumarsingh
 
 ## 🛠️ Skills & Technologies
 
-### Programming Languages
+### Programming & Data
 - Python
-- TypeScript
-- JavaScript
-
-### Databases
 - SQL
-- NoSQL
-- PostgreSQL
-- MySQL
-
-### Web Development
-- HTML
-- React
-- Node.js
-- Express.js
-- Prisma ORM
-
-### Data Analysis & Visualization
 - NumPy
 - Pandas
-- Excel
+
+### Web & Development
+- HTML
+- JavaScript
+- TypeScript
+
+### Tools & Platforms
 - Tableau
+- Excel
+- Git / GitHub
 
 ## 📊 Featured Projects
 
-### 1. Airbnb Data Analysis (SectionC_Group12_Finance)
-**Technologies:** Excel, Python  
-**Description:** Structured data-driven analysis of 89,999 cleaned financial transactions from a raw 100,000-row Airbnb dataset. Built as part of the Data Visualization & Analytics capstone at NST x RU.  
-**GitHub:** [SectionC_Group12_Finance](https://github.com/VanshP018/SectionC_Group12_Finance)  
-**Live Demo:** [Google Sheets](https://docs.google.com/spreadsheets/d/1cr1qeJf9jVtA1wgLpWgUd_yxEgnW2cgz4zV3d7614Qs/edit?usp=sharing)
+### Netflix Dashboard — `netflix_dashboard`
+Technologies: Tableau / Python
+Description: Interactive dashboard exploring Netflix content distribution, genre trends, and viewing patterns.  
+GitHub: https://github.com/jatinkumarsingh/netflix_dashboard
 
-### 2. Netflix Dashboard
-**Technologies:** Tableau  
-**Description:** Analytics project exploring Netflix title data to uncover content distribution, trends, and patterns.  
-**GitHub:** [Netflix-Dashboard](https://github.com/VanshP018/Netflix-Dashboard)  
-**Live Demo:** [Tableau Public](https://public.tableau.com/app/profile/vansh.panwar7524/viz/Netflixanalysis_17774455730650/Netflix?publish=yes)
+### World Cup Analysis — `worldcup_analysis`
+Technologies: Python (pandas, matplotlib)
+Description: Exploratory data analysis and visualizations for FIFA World Cup datasets.  
+GitHub: https://github.com/jatinkumarsingh/worldcup_analysis
 
-### 3. Stock Market Analysis Dashboard
-**Technologies:** Tableau  
-**Description:** Comprehensive interactive dashboard for analyzing stock market trends and performance metrics across multiple companies.  
-**GitHub:** [stockmarket-dashboard](https://github.com/VanshP018/stockmarket-dashboard)  
-**Live Demo:** [Tableau Public](https://public.tableau.com/app/profile/vansh.panwar7524/viz/StockMarketAnalysis_Dashboard_17774470809140/Dashboard1?publish=yes)
+### House Price Listings — `B_G8_HOUSEPRICELIST`
+Technologies: Excel / Python
+Description: House price listings analysis and preprocessing scripts for price prediction and insights.  
+GitHub: https://github.com/jatinkumarsingh/B_G8_HOUSEPRICELIST
 
 ## 🌟 Features
 
-- **Responsive Design:** Optimized for desktop and mobile devices
-- **Dark Theme:** GitHub-inspired dark mode interface
-- **Interactive Projects:** Clickable project cards with modal details
-- **Search & Filter:** Find projects by name, description, or technology
-- **Live Demos:** Direct links to deployed dashboards and analyses
-- **Contact Integration:** Easy access to professional profiles and contact information
+- Responsive, dark-themed portfolio layout
+- Clickable project cards with preview images and links
+- Local search and filter for project exploration
+- Contact links (email / GitHub) for quick outreach
 
-## 🚀 Deployment
+## 🚀 Run Locally
 
-This portfolio is built with pure HTML, CSS, and JavaScript - no build process required. Simply open `index.html` in any modern web browser.
+Open the site locally by opening `index.html` in any modern browser:
 
-### GitHub Pages Deployment
-1. Push this repository to GitHub
-2. Go to repository Settings > Pages
-3. Select "Deploy from a branch"
-4. Choose "main" branch and "/ (root)" folder
-5. Save and wait for deployment
-
-The site will be available at: `https://vanshp018.github.io/portfolio_dataAnalyst/`
+```bash
+open index.html
+```
 
 ## 📁 Project Structure
 
 ```
-portfolio-dva/
+portfolio_dataAnalyst/
 ├── index.html          # Main portfolio page
 ├── images/             # Project screenshots and profile image
 │   ├── profile.jpeg
-│   ├── finance.png
 │   ├── netflix.png
-│   └── stockmarket.png
-└── README.md          # This file
+│   ├── worldcup.png
+│   └── housepriceing.png
+└── README.md           # This file
 ```
 
-## 🤝 Connect With Me
+## 🤝 Connect
 
-I'm always open to discussing data analytics opportunities, collaborations, or interesting projects. Feel free to reach out!
+If you'd like to collaborate or discuss opportunities, reach out via email or GitHub.
 
-- **Email:** vanshpanwar0018@gmail.com
-- **LinkedIn:** [Vansh Panwar](https://www.linkedin.com/in/vanshpanwar018/)
-- **GitHub:** [VanshP018](https://github.com/VanshP018)
-
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
+- Email: jatinkumarsingh694@gmail.com
+- GitHub: https://github.com/jatinkumarsingh
 
 ---
 
-⭐ **Star this repo** if you find it interesting!</content>
+⭐ If you find this repo useful, a star is appreciated!
 <parameter name="filePath">/Users/vansh/Desktop/portfolio-dva/README.md
